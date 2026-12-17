@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22336885.svg)](https://doi.org/10.5281/zenodo.22336885)
 
+> **Retired.** This repository is no longer developed, and is archived read-only.
+> Its tools, under the same names and with the fixes made since v2.3.0, are in
+> [bibliograph-mcp](https://github.com/ckgerteis/bibliograph-mcp), one server for the
+> whole family. To load this source alone there, pass `--only openalex` (or set
+> `BIBLIOGRAPH_ONLY=openalex`). Releases up to v2.3.0 stay published and citable at
+> their Zenodo DOIs; cite the release you actually used.
+
 MCP stdio server for the OpenAlex API (global scholarly graph).
 
 Data via OpenAlex, OurResearch.
